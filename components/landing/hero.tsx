@@ -326,7 +326,7 @@ export function Hero() {
                 platform
               </p>
             </div>
-            <Link href="/agent/auth/register">
+            <Link href="/auth/register">
               <Button className="rounded-full font-outfit">Become an Agent</Button>
             </Link>
           </div>
