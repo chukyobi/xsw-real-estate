@@ -22,7 +22,7 @@ const promoProperties = [
     bedrooms: 3,
     bathrooms: 3,
     size: "250 sqm",
-    image: "/luxury-apartment-ikoyi.jpg",
+    image: "/residential2.jpg",
   },
   {
     id: 2,
@@ -32,7 +32,7 @@ const promoProperties = [
     discount: "15% OFF",
     type: "commercial",
     size: "350 sqm",
-    image: "/office-space-vi.jpg",
+    image: "/commercial2.jpg",
   },
   {
     id: 3,
@@ -44,7 +44,7 @@ const promoProperties = [
     bedrooms: 5,
     bathrooms: 6,
     size: "600 sqm",
-    image: "/waterfront-villa.jpg",
+    image: "/residential4.jpg",
   },
   {
     id: 4,
@@ -135,7 +135,7 @@ export function PropertiesOnPromo() {
               <div className="relative h-full">
                 <div className="aspect-[16/9] w-full overflow-hidden">
                   <Image
-                    src={promoProperties[0].image || "/placeholder.svg"}
+                    src={promoProperties[0].image || "/residential2.jpg"}
                     alt={promoProperties[0].title}
                     width={800}
                     height={600}
