@@ -195,7 +195,7 @@ export function Hero() {
           <div className="hero-image md:col-span-3">
             <div className="overflow-hidden rounded-3xl">
               <Image
-                src="/hero3.jpg"
+                src="/hero3.jp.jpg"
                 alt="Luxury Property"
                 width={400}
                 height={600}
