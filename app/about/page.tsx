@@ -343,7 +343,7 @@ export default function AboutPage() {
               <Card className="overflow-hidden rounded-3xl border-none shadow-md transition-all hover:-translate-y-1 hover:shadow-lg">
                 <div className="aspect-square overflow-hidden">
                   <Image
-                    src="/team03.jpg"
+                    src="/team3.jpg"
                     alt="Ibrahim Bello"
                     width={400}
                     height={400}
