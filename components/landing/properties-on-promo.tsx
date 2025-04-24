@@ -86,10 +86,11 @@ export function PropertiesOnPromo() {
         {
           opacity: 1,
           y: 0,
-          duration: 0.8,
+          duration: 0.5,
           scrollTrigger: {
             trigger: headingRef.current,
             start: "top 80%",
+            once: true
           },
         },
       )
@@ -101,12 +102,13 @@ export function PropertiesOnPromo() {
         {
           opacity: 1,
           y: 0,
-          duration: 0.8,
-          stagger: 0.15,
+          duration: 0.5,
+          stagger: 0.1,
           ease: "power2.out",
           scrollTrigger: {
             trigger: cardsRef.current,
             start: "top 75%",
+            once: true
           },
         },
       )
