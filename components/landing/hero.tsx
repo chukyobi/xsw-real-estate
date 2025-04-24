@@ -165,7 +165,7 @@ export function Hero() {
       <div className="mx-auto max-w-[1400px] px-6">
         <div ref={textRef} className="mx-auto mb-12 max-w-3xl text-center">
           <h1 className="font-outfit text-4xl font-bold sm:text-5xl md:text-6xl lg:text-7xl">
-  Find Your Property in Nigeria
+  Find Your Dream Property in Nigeria
 </h1>
           <p className="mt-6 text-lg text-muted-foreground md:text-xl">
             Say goodbye to endless searches and confusion.
