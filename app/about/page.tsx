@@ -12,52 +12,72 @@ export default function AboutPage() {
       <MainNavigation />
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative bg-muted/30 py-16 md:py-24">
-          <div className="absolute inset-0 overflow-hidden">
-            <div className="absolute -right-10 -top-10 h-64 w-64 rounded-full bg-primary/10 blur-3xl"></div>
-            <div className="absolute -bottom-10 -left-10 h-64 w-64 rounded-full bg-primary/10 blur-3xl"></div>
-          </div>
-          <div className="container relative">
-            <div className="grid gap-12 md:grid-cols-2 md:items-center">
-              <div className="space-y-6">
-                <div className="inline-block rounded-lg bg-primary/10 px-3 py-1 text-sm text-primary">About Us</div>
-                <h1 className="font-outfit text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl">
-                  Nigeria's Premier Real Estate Company
-                </h1>
-                <p className="text-lg text-muted-foreground">
-                  Founded in 2008, EstateNigeria has grown to become the leading real estate company in Nigeria,
-                  providing exceptional property solutions across the country.
-                </p>
-                <div className="flex flex-wrap gap-4">
-                  <Link href="/properties">
-                    <Button className="rounded-full font-outfit">Explore Properties</Button>
-                  </Link>
-                  <Link href="/contact">
-                    <Button variant="outline" className="rounded-full font-outfit">
-                      Contact Us
-                    </Button>
-                  </Link>
-                </div>
-              </div>
-              <div className="relative">
-                <div className="overflow-hidden rounded-3xl shadow-xl">
-                  <Image
-                    src="/about3.jpg"
-                    alt="EstateNigeria Team"
-                    width={600}
-                    height={400}
-                    className="h-full w-full object-cover"
-                  />
-                </div>
-                <div className="absolute -bottom-6 -right-6 hidden rounded-xl bg-primary p-6 text-primary-foreground shadow-lg md:block">
-                  <p className="font-outfit text-2xl font-bold">15+</p>
-                  <p className="text-sm">Years of Excellence</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
+       <section className="relative bg-muted/30 py-16 md:py-24">
+  {/* Background with dotted grid and faded image */}
+  <div className="absolute inset-0 overflow-hidden">
+    {/* Dotted grid background */}
+    <div 
+      className="absolute inset-0 opacity-10"
+      style={{
+        backgroundImage: 'url("data:image/svg+xml,%3Csvg width=\'20\' height=\'20\' viewBox=\'0 0 20 20\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Ccircle cx=\'10\' cy=\'10\' r=\'1\' fill=\'%23000000\'/%3E%3C/svg%3E")',
+        backgroundSize: '20px 20px'
+      }}
+    ></div>
+    
+    {/* Faded background image */}
+    <div 
+      className="absolute inset-0 opacity-5 bg-cover bg-center"
+      style={{
+        backgroundImage: 'url("/about02.jpg")',
+        backgroundBlendMode: 'overlay'
+      }}
+    ></div>
+    
+    {/* Gradient blobs */}
+    <div className="absolute -right-10 -top-10 h-64 w-64 rounded-full bg-primary/10 blur-3xl"></div>
+    <div className="absolute -bottom-10 -left-10 h-64 w-64 rounded-full bg-primary/10 blur-3xl"></div>
+  </div>
 
+  <div className="container relative">
+    <div className="grid gap-12 md:grid-cols-2 md:items-center">
+      <div className="space-y-6">
+        <div className="inline-block rounded-lg bg-primary/10 px-3 py-1 text-sm text-primary">About Us</div>
+        <h1 className="font-outfit text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl">
+          Nigeria's Premier Real Estate Company
+        </h1>
+        <p className="text-lg text-muted-foreground">
+          Founded in 2008, EstateNigeria has grown to become the leading real estate company in Nigeria,
+          providing exceptional property solutions across the country.
+        </p>
+        <div className="flex flex-wrap gap-4">
+          <Link href="/properties">
+            <Button className="rounded-full font-outfit">Explore Properties</Button>
+          </Link>
+          <Link href="/contact">
+            <Button variant="outline" className="rounded-full font-outfit">
+              Contact Us
+            </Button>
+          </Link>
+        </div>
+      </div>
+      <div className="relative">
+        <div className="overflow-hidden rounded-3xl shadow-xl">
+          <Image
+            src="/about03.jpg"
+            alt="EstateNigeria Team"
+            width={600}
+            height={400}
+            className="h-full w-full object-cover"
+          />
+        </div>
+        <div className="absolute -bottom-6 -right-6 hidden rounded-xl bg-primary p-6 text-primary-foreground shadow-lg md:block">
+          <p className="font-outfit text-2xl font-bold">15+</p>
+          <p className="text-sm">Years of Excellence</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
         {/* Our Story Section */}
         <section className="py-16 md:py-24">
           <div className="container">
