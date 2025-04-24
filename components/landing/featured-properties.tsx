@@ -22,7 +22,7 @@ const featuredProperties = [
     bedrooms: 3,
     bathrooms: 3,
     size: "250 sqm",
-    image: "/placeholder.svg?height=600&width=800",
+    image: "/residential02.jpg?height=600&width=800",
     featured: true,
   },
   {
@@ -32,7 +32,7 @@ const featuredProperties = [
     price: "₦85,000,000",
     type: "commercial",
     size: "350 sqm",
-    image: "/placeholder.svg?height=600&width=800",
+    image: "/commercial01.jpg?height=600&width=800",
     featured: true,
   },
   {
@@ -44,7 +44,7 @@ const featuredProperties = [
     bedrooms: 5,
     bathrooms: 6,
     size: "600 sqm",
-    image: "/placeholder.svg?height=600&width=800",
+    image: "/residential03.jpg?height=600&width=800",
     featured: true,
   },
   {
@@ -54,7 +54,7 @@ const featuredProperties = [
     price: "₦75,000,000",
     type: "land",
     size: "1000 sqm",
-    image: "/placeholder.svg?height=600&width=800",
+    image: "/land02.jpg?height=600&width=800",
     featured: true,
   },
   {
@@ -66,7 +66,7 @@ const featuredProperties = [
     bedrooms: 4,
     bathrooms: 4,
     size: "350 sqm",
-    image: "/placeholder.svg?height=600&width=800",
+    image: "/residential05.jpg?height=600&width=800",
     featured: true,
   },
   {
@@ -76,7 +76,7 @@ const featuredProperties = [
     price: "₦65,000,000",
     type: "commercial",
     size: "200 sqm",
-    image: "/placeholder.svg?height=600&width=800",
+    image: "/commercial03.jpg?height=600&width=800",
     featured: true,
   },
 ]
