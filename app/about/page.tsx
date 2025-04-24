@@ -285,7 +285,7 @@ export default function AboutPage() {
               <Card className="overflow-hidden rounded-3xl border-none shadow-md transition-all hover:-translate-y-1 hover:shadow-lg">
                 <div className="aspect-square overflow-hidden">
                   <Image
-                    src="/team-member-1.jpg"
+                    src="/team01.jpg"
                     alt="Oluwaseun Adeyemi"
                     width={400}
                     height={400}
@@ -304,7 +304,7 @@ export default function AboutPage() {
               <Card className="overflow-hidden rounded-3xl border-none shadow-md transition-all hover:-translate-y-1 hover:shadow-lg">
                 <div className="aspect-square overflow-hidden">
                   <Image
-                    src="/team-member-2.jpg"
+                    src="/team02.jpg"
                     alt="Chioma Okonkwo"
                     width={400}
                     height={400}
@@ -312,7 +312,7 @@ export default function AboutPage() {
                   />
                 </div>
                 <CardContent className="p-6 text-center">
-                  <h3 className="font-outfit text-xl font-semibold">Chioma Okonkwo</h3>
+                  <h3 className="font-outfit text-xl font-semibold">Chioma Gates</h3>
                   <p className="mt-1 text-primary">Chief Operations Officer</p>
                   <p className="mt-3 text-sm text-muted-foreground">
                     Chioma oversees all operational aspects of EstateNigeria, ensuring excellence in service delivery.
@@ -323,7 +323,7 @@ export default function AboutPage() {
               <Card className="overflow-hidden rounded-3xl border-none shadow-md transition-all hover:-translate-y-1 hover:shadow-lg">
                 <div className="aspect-square overflow-hidden">
                   <Image
-                    src="/team-member-3.jpg"
+                    src="/team03.jpg"
                     alt="Ibrahim Bello"
                     width={400}
                     height={400}
@@ -342,7 +342,7 @@ export default function AboutPage() {
               <Card className="overflow-hidden rounded-3xl border-none shadow-md transition-all hover:-translate-y-1 hover:shadow-lg">
                 <div className="aspect-square overflow-hidden">
                   <Image
-                    src="/team-member-4.jpg"
+                    src="/team04.jpg"
                     alt="Amara Nwosu"
                     width={400}
                     height={400}
@@ -350,7 +350,7 @@ export default function AboutPage() {
                   />
                 </div>
                 <CardContent className="p-6 text-center">
-                  <h3 className="font-outfit text-xl font-semibold">Amara Nwosu</h3>
+                  <h3 className="font-outfit text-xl font-semibold">Amina Danjuma</h3>
                   <p className="mt-1 text-primary">Director of Marketing</p>
                   <p className="mt-3 text-sm text-muted-foreground">
                     Amara drives our marketing strategies, ensuring our properties reach the right audience.
