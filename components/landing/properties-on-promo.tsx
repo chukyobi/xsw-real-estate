@@ -66,7 +66,7 @@ const promoProperties = [
     bedrooms: 4,
     bathrooms: 4,
     size: "350 sqm",
-    image: "/residential03.jpg",
+    image: "/residential02.jpg",
   },
 ]
 
@@ -90,7 +90,6 @@ export function PropertiesOnPromo() {
           scrollTrigger: {
             trigger: headingRef.current,
             start: "top 80%",
-            once: true
           },
         },
       )
@@ -108,7 +107,6 @@ export function PropertiesOnPromo() {
           scrollTrigger: {
             trigger: cardsRef.current,
             start: "top 75%",
-            once: true
           },
         },
       )
@@ -142,8 +140,6 @@ export function PropertiesOnPromo() {
                     width={800}
                     height={600}
                     className="h-full w-full object-cover transition-transform group-hover:scale-105"
-                    placeholder="blur"
-                    blurDataURL={property.placeholder}
                   />
                 </div>
                 <Badge className="absolute left-4 top-4" variant="secondary">
