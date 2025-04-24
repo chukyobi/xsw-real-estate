@@ -83,16 +83,7 @@ export function VideoSection() {
             <Card className="overflow-hidden rounded-3xl border-none shadow-xl">
               <CardContent className="p-0">
                 <div className="aspect-video w-full bg-black relative">
-                  <iframe
-                    width="100%"
-                    height="100%"
-                    src="https://www.youtube.com/embed/dQw4w9WgXcQ"
-                    title="EstateNigeria Featured Video"
-                    frameBorder="0"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                    allowFullScreen
-                    className="h-full w-full"
-                  ></iframe>
+                  <iframe width="560" height="315" src="https://www.youtube.com/embed/M1lQLCsBL0g?si=MC6TgdDNNznRNF3H" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                   <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
                     <div className="rounded-full bg-primary/20 p-4 backdrop-blur-sm">
                       <FaPlay className="h-12 w-12 text-white" />
