@@ -93,7 +93,7 @@ export function CtaSection() {
                 <Button
                   size="lg"
                   variant="primary"
-                  className="cta-button h-12 border-primary-foreground/20 px-8 font-outfit text-white"
+                  className="cta-button h-12 bg-blue-100 px-8 font-outfit text-white"
                 >
                   Contact an Agent
                 </Button>
