@@ -156,7 +156,10 @@ export function Hero() {
   }, [])
 
   return (
-    <section ref={heroRef} className="relative w-full overflow-hidden bg-background py-12 md:py-20">
+    <section ref={heroRef} style={{
+      backgroundImage: 'url("data:image/svg+xml,%3Csvg width=\'20\' height=\'20\' viewBox=\'0 0 20 20\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Ccircle cx=\'10\' cy=\'10\' r=\'1\' fill=\'%23000000\' fill-opacity=\'0.2\'/%3E%3C/svg%3E")',
+      backgroundSize: '20px 20px'
+    }} className="relative w-full overflow-hidden bg-background py-12 md:py-20">
       <div className="mx-auto max-w-[1400px] px-6">
         <div ref={textRef} className="mx-auto mb-12 max-w-3xl text-center">
           <h1 className="font-outfit text-4xl font-bold  sm:text-5xl md:text-6xl lg:text-7xl">
