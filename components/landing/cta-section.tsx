@@ -92,8 +92,8 @@ export function CtaSection() {
               <Link href="/contact">
                 <Button
                   size="lg"
-                  variant="outline"
-                  className="cta-button h-12 border-primary-foreground/20 px-8 font-outfit text-primary-foreground hover:bg-primary-foreground/10"
+                  variant="primary"
+                  className="cta-button h-12 border-primary-foreground/20 px-8 font-outfit text-white"
                 >
                   Contact an Agent
                 </Button>
