@@ -42,7 +42,7 @@ export default function AboutPage() {
               <div className="relative">
                 <div className="overflow-hidden rounded-3xl shadow-xl">
                   <Image
-                    src="/about-hero.jpg"
+                    src="/about3.jpg"
                     alt="EstateNigeria Team"
                     width={600}
                     height={400}
