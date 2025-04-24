@@ -20,6 +20,40 @@ import {
   FaKey,
 } from "react-icons/fa"
 
+const CircularText = ({ word }: { word: string }) => {
+  const radius = 24; // Adjust based on your needs
+  const characters = word.split('');
+
+  return (
+    <span className="relative inline-block h-[50px] w-[50px] mx-1">
+      <svg
+        viewBox={`0 0 ${radius * 2} ${radius * 2}`}
+        className="absolute h-full w-full"
+      >
+        <defs>
+          <path
+            id="circlePath"
+            d={`M ${radius}, ${radius} m -${radius}, 0 a ${radius},${radius} 0 1,0 ${radius * 2},0 a ${radius},${radius} 0 1,0 -${radius * 2},0`}
+          />
+        </defs>
+        <text>
+          <textPath
+            href="#circlePath"
+            startOffset="50%"
+            textAnchor="middle"
+            fill="currentColor"
+            className="font-bold"
+            style={{ fontSize: '12px' }} // Adjust font size as needed
+          >
+            {word}
+          </textPath>
+        </text>
+      </svg>
+    </span>
+  );
+};
+
+
 export function Hero() {
   const heroRef = useRef<HTMLDivElement>(null)
   const textRef = useRef<HTMLDivElement>(null)
@@ -162,9 +196,9 @@ export function Hero() {
     }} className="relative w-full overflow-hidden bg-background py-12 md:py-20">
       <div className="mx-auto max-w-[1400px] px-6">
         <div ref={textRef} className="mx-auto mb-12 max-w-3xl text-center">
-          <h1 className="font-outfit text-4xl font-bold  sm:text-5xl md:text-6xl lg:text-7xl">
-            Find Your Dream Property in Nigeria
-          </h1>
+          <h1 className="font-outfit text-4xl font-bold sm:text-5xl md:text-6xl lg:text-7xl">
+  Find Your <CircularText word="Dream" /> Property in Nigeria
+</h1>
           <p className="mt-6 text-lg text-muted-foreground md:text-xl">
             Say goodbye to endless searches and confusion.
             <br />
