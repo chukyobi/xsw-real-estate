@@ -60,7 +60,7 @@ export function AboutSection() {
           <div ref={imageRef} className="relative">
             <div className="relative aspect-[4/3] overflow-hidden rounded-2xl shadow-lg">
               <Image
-                src="/placeholder.svg?height=800&width=1000"
+                src="/about01.jpg?height=800&width=1000"
                 alt="About EstateNigeria"
                 width={1000}
                 height={800}
