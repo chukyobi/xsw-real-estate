@@ -25,13 +25,7 @@ export default function AboutPage() {
     ></div>
     
     {/* Faded background image */}
-    <div 
-      className="absolute inset-0 opacity-5 bg-cover bg-center"
-      style={{
-        backgroundImage: 'url("/about02.jpg")',
-        backgroundBlendMode: 'overlay'
-      }}
-    ></div>
+
     
     {/* Gradient blobs */}
     <div className="absolute -right-10 -top-10 h-64 w-64 rounded-full bg-primary/10 blur-3xl"></div>
@@ -66,7 +60,7 @@ export default function AboutPage() {
             src="/about03.jpg"
             alt="EstateNigeria Team"
             width={600}
-            height={300}
+            height={400}
             className="h-full w-full object-cover"
           />
         </div>
