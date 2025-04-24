@@ -66,7 +66,7 @@ const promoProperties = [
     bedrooms: 4,
     bathrooms: 4,
     size: "350 sqm",
-    image: "/residential05.jpg",
+    image: "/residential03.jpg",
   },
 ]
 
