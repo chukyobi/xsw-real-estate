@@ -70,7 +70,7 @@ const promoProperties = [
   },
 ]
 
-export function PropertiesOnPromo() {
+export default function PropertiesOnPromo() {
   const sectionRef = useRef<HTMLElement>(null)
   const headingRef = useRef<HTMLDivElement>(null)
   const cardsRef = useRef<HTMLDivElement>(null)
