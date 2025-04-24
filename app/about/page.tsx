@@ -66,7 +66,7 @@ export default function AboutPage() {
             src="/about03.jpg"
             alt="EstateNigeria Team"
             width={600}
-            height={400}
+            height={300}
             className="h-full w-full object-cover"
           />
         </div>
